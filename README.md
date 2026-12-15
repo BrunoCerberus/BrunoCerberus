@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A177FE&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=100&lines=Building+beautiful+iOS+experiences;Clean+Architecture+%7C+SwiftUI+%7C+UIKit;Turning+ideas+into+pixel-perfect+apps)](https://git.io/typing-svg)
 
-**Bruno Lopes de Mello** · Senior iOS & AI Engineer · [brunocerberus.github.io](https://brunocerberus.github.io)
+**Bruno Lopes de Mello** · Senior iOS & AI Engineer · [brunomello.dev](https://brunomello.dev)
 
 </div>
 
@@ -128,7 +128,7 @@ struct Developer: Identifiable {
 
 <div align="center">
 
-<a href="https://brunocerberus.github.io">
+<a href="https://brunomello.dev">
   <img src="https://img.shields.io/badge/Portfolio-a177fe?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/bruno-lopes-de-mello/">
